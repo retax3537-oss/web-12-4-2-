@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>9주차 CSS3 고급 활용 실습</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>9주차 CSS3 고급 실습</h1>
+    <button type="button" class="cta-btn">실습 보기</button>
+  </header>
+
+  <main class="container">
+    <!-- ① 기본: .box 가로·세로 정가운데 배치 (높이 240px, 연한 보라색) -->
+    <section class="lab-section">
+      <h2>① Flexbox 중앙 정렬 박스</h2>
+      <div class="box">
+        <p>가로·세로 정가운데 배치</p>
+      </div>
+    </section>
+
+    <!-- ② 기본: ul 가로 내비게이션 메뉴 및 hover 색상 변경 -->
+    <section class="lab-section">
+      <h2>② 가로 내비게이션 메뉴</h2>
+      <nav aria-label="메인 내비게이션">
+        <ul class="nav-list">
+          <li><a href="#flex-cards">Flex 카드</a></li>
+          <li><a href="#auto-gallery">자동 갤러리</a></li>
+          <li><a href="#responsive-grid">반응형 그리드</a></li>
+          <li><a href="#override-fix">순서 교정</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <!-- ③ 심화: 미디어쿼리 없는 Flex 반응형 카드 목록 -->
+    <section id="flex-cards" class="lab-section">
+      <h2>③ 미디어쿼리 없는 Flex 카드 목록</h2>
+      <div class="flex-cards">
+        <article class="card">
+          <h3>카드 1</h3>
+          <p>기본 너비 240px이며 공간에 맞춰 늘어나거나 줄어듭니다.</p>
+        </article>
+        <article class="card">
+          <h3>카드 2</h3>
+          <p>flex-wrap과 gap 16px을 적용해 자연스럽게 줄바꿈됩니다.</p>
+        </article>
+        <article class="card">
+          <h3>카드 3</h3>
+          <p>padding, 테두리, 둥근 모서리로 카드 형태를 잡았습니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ④ 기본: 미디어쿼리 없는 자동 열 확장 갤러리 격자 -->
+    <section id="auto-gallery" class="lab-section">
+      <h2>④ 미디어쿼리 없는 반응형 갤러리 격자</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item">갤러리 1</div>
+        <div class="gallery-item">갤러리 2</div>
+        <div class="gallery-item">갤러리 3</div>
+        <div class="gallery-item">갤러리 4</div>
+      </div>
+    </section>
+
+    <!-- ⑤ 응용: 모바일 우선 반응형 카드 격자 (기본 1열 -> 640px 2열 -> 1024px 3열) -->
+    <section id="responsive-grid" class="lab-section">
+      <h2>⑤ 모바일 우선 반응형 카드 격자</h2>
+      <div class="mobile-first-grid">
+        <article class="card">
+          <h3>모바일 우선 카드 A</h3>
+          <p>좁은 화면에서는 1열로 표시됩니다.</p>
+        </article>
+        <article class="card">
+          <h3>모바일 우선 카드 B</h3>
+          <p>640px 이상에서는 2열로 배치됩니다.</p>
+        </article>
+        <article class="card">
+          <h3>모바일 우선 카드 C</h3>
+          <p>1024px 이상에서는 3열로 확장됩니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ⑥ 심화: 미디어쿼리가 뒤 규칙에 덮이는 문제 해결 -->
+    <section id="override-fix" class="lab-section">
+      <h2>⑥ 미디어쿼리 순서 교정 대상 박스</h2>
+      <div class="collapse-box">
+        <p>좁은 화면(600px 이하)에서 세로 배치로 접히는 영역</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
