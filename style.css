@@ -65,7 +65,7 @@ h1 {
   color: var(--text-color);
 }
 
-/* ① 기본: .box 가로·세로 정가운데, 높이 240px, 연한 보라색 배경 */
+/* ① 기본: .box 가로·세로 정가운데, 높이 240px,  보라색 배경 */
 .box {
   height: 240px;
   background-color: var(--soft-purple);
